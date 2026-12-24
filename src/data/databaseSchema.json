@@ -1,0 +1,508 @@
+{
+  "tables": {
+    "public.agendamentos": {
+      "schema": "public",
+      "name": "agendamentos",
+      "columns": {
+        "id": {
+          "type": "uuid"
+        },
+        "cliente_nome": {
+          "type": "text"
+        },
+        "cliente_cpf": {
+          "type": "text"
+        },
+        "cliente_whatsapp": {
+          "type": "text"
+        },
+        "tipo_estabelecimento": {
+          "type": "text"
+        },
+        "servico_nome": {
+          "type": "text"
+        },
+        "profissional": {
+          "type": "text"
+        },
+        "data_agendada": {
+          "type": "text"
+        },
+        "horario_agendado": {
+          "type": "text"
+        },
+        "status": {
+          "type": "text"
+        },
+        "protocolo": {
+          "type": "text"
+        },
+        "observacoes": {
+          "type": "text"
+        },
+        "createdAt": {
+          "type": "timestamp without time zone"
+        },
+        "updatedAt": {
+          "type": "timestamp without time zone"
+        }
+      }
+    },
+    "public.assinaturas": {
+      "schema": "public",
+      "name": "assinaturas",
+      "columns": {
+        "id": {
+          "type": "uuid"
+        },
+        "cliente_nome": {
+          "type": "text"
+        },
+        "cliente_email": {
+          "type": "text"
+        },
+        "cliente_cpf_cnpj": {
+          "type": "text"
+        },
+        "cliente_telefone": {
+          "type": "text"
+        },
+        "plano": {
+          "type": "text"
+        },
+        "ciclo": {
+          "type": "text"
+        },
+        "valor": {
+          "type": "double precision"
+        },
+        "gateway": {
+          "type": "text"
+        },
+        "metodo_pagamento": {
+          "type": "text"
+        },
+        "gateway_id": {
+          "type": "text"
+        },
+        "status": {
+          "type": "text"
+        },
+        "pix_copia_cola": {
+          "type": "text"
+        },
+        "link_pagamento": {
+          "type": "text"
+        },
+        "vencimento": {
+          "type": "text"
+        },
+        "createdAt": {
+          "type": "timestamp without time zone"
+        },
+        "updatedAt": {
+          "type": "timestamp without time zone"
+        },
+        "periodo_teste_dias": {
+          "type": "double precision"
+        },
+        "data_primeira_cobranca": {
+          "type": "text"
+        },
+        "user_id": {
+          "type": "text"
+        },
+        "plano_id": {
+          "type": "double precision"
+        },
+        "preco_id": {
+          "type": "text"
+        },
+        "stripe_status": {
+          "type": "text"
+        }
+      }
+    },
+    "public.ativos_ti": {
+      "schema": "public",
+      "name": "ativos_ti",
+      "columns": {
+        "id": {
+          "type": "uuid"
+        },
+        "tag": {
+          "type": "text"
+        },
+        "nome": {
+          "type": "text"
+        },
+        "categoria": {
+          "type": "text"
+        },
+        "fabricante": {
+          "type": "text"
+        },
+        "numero_serie": {
+          "type": "text"
+        },
+        "valor": {
+          "type": "double precision"
+        },
+        "status": {
+          "type": "text"
+        },
+        "usuario_responsavel": {
+          "type": "text"
+        },
+        "departamento": {
+          "type": "text"
+        },
+        "garantia_vencimento": {
+          "type": "text"
+        },
+        "observacoes": {
+          "type": "text"
+        },
+        "createdAt": {
+          "type": "timestamp without time zone"
+        },
+        "updatedAt": {
+          "type": "timestamp without time zone"
+        }
+      }
+    },
+    "public.boletos_dda": {
+      "schema": "public",
+      "name": "boletos_dda",
+      "columns": {
+        "id": {
+          "type": "uuid"
+        },
+        "user_id": {
+          "type": "text"
+        },
+        "cliente_cpf_cnpj": {
+          "type": "text"
+        },
+        "beneficiario": {
+          "type": "text"
+        },
+        "tipo_conta": {
+          "type": "text"
+        },
+        "descricao": {
+          "type": "text"
+        },
+        "valor": {
+          "type": "double precision"
+        },
+        "data_emissao": {
+          "type": "text"
+        },
+        "data_vencimento": {
+          "type": "text"
+        },
+        "status": {
+          "type": "text"
+        },
+        "linha_digitavel": {
+          "type": "text"
+        },
+        "pix_copia_cola": {
+          "type": "text"
+        },
+        "lembrete_notificacao": {
+          "type": "text"
+        },
+        "notificacao_lida": {
+          "type": "boolean"
+        },
+        "data_pagamento": {
+          "type": "text"
+        },
+        "comprovante_autenticacao": {
+          "type": "text"
+        },
+        "createdAt": {
+          "type": "timestamp without time zone"
+        },
+        "updatedAt": {
+          "type": "timestamp without time zone"
+        }
+      }
+    },
+    "public.emprestimos_ti": {
+      "schema": "public",
+      "name": "emprestimos_ti",
+      "columns": {
+        "id": {
+          "type": "uuid"
+        },
+        "ativo_tag": {
+          "type": "text"
+        },
+        "nome_ativo": {
+          "type": "text"
+        },
+        "colaborador": {
+          "type": "text"
+        },
+        "departamento": {
+          "type": "text"
+        },
+        "data_emprestimo": {
+          "type": "text"
+        },
+        "data_prevista_devolucao": {
+          "type": "text"
+        },
+        "status": {
+          "type": "text"
+        },
+        "termo_assinado": {
+          "type": "boolean"
+        },
+        "observacoes": {
+          "type": "text"
+        },
+        "createdAt": {
+          "type": "timestamp without time zone"
+        },
+        "updatedAt": {
+          "type": "timestamp without time zone"
+        }
+      }
+    },
+    "public.manutencoes_ti": {
+      "schema": "public",
+      "name": "manutencoes_ti",
+      "columns": {
+        "id": {
+          "type": "uuid"
+        },
+        "ativo_tag": {
+          "type": "text"
+        },
+        "nome_ativo": {
+          "type": "text"
+        },
+        "tipo": {
+          "type": "text"
+        },
+        "descricao": {
+          "type": "text"
+        },
+        "prioridade": {
+          "type": "text"
+        },
+        "status": {
+          "type": "text"
+        },
+        "data_agendada": {
+          "type": "text"
+        },
+        "custo_estimado": {
+          "type": "double precision"
+        },
+        "createdAt": {
+          "type": "timestamp without time zone"
+        },
+        "updatedAt": {
+          "type": "timestamp without time zone"
+        }
+      }
+    },
+    "public.perfis_onboarding": {
+      "schema": "public",
+      "name": "perfis_onboarding",
+      "columns": {
+        "id": {
+          "type": "uuid"
+        },
+        "tipo_perfil": {
+          "type": "text"
+        },
+        "nome_usuario": {
+          "type": "text"
+        },
+        "email": {
+          "type": "text"
+        },
+        "telefone_whatsapp": {
+          "type": "text"
+        },
+        "ramo_empresa": {
+          "type": "text"
+        },
+        "cnpj": {
+          "type": "text"
+        },
+        "nome_fantasia": {
+          "type": "text"
+        },
+        "razao_social": {
+          "type": "text"
+        },
+        "faturamento_mensal": {
+          "type": "double precision"
+        },
+        "num_funcionarios": {
+          "type": "double precision"
+        },
+        "custo_folha_funcionarios": {
+          "type": "double precision"
+        },
+        "desafios_principais": {
+          "type": "text"
+        },
+        "profissao": {
+          "type": "text"
+        },
+        "renda_mensal": {
+          "type": "double precision"
+        },
+        "gastos_mensais": {
+          "type": "double precision"
+        },
+        "meta_economia": {
+          "type": "double precision"
+        },
+        "prazo_meses": {
+          "type": "double precision"
+        },
+        "planos_vida": {
+          "type": "text"
+        },
+        "diagnostico_ia": {
+          "type": "text"
+        },
+        "decisoes_sugeridas": {
+          "type": "text"
+        },
+        "planilhas_geradas": {
+          "type": "jsonb"
+        },
+        "createdAt": {
+          "type": "timestamp without time zone"
+        },
+        "updatedAt": {
+          "type": "timestamp without time zone"
+        }
+      }
+    },
+    "public.servicos_agendamento": {
+      "schema": "public",
+      "name": "servicos_agendamento",
+      "columns": {
+        "id": {
+          "type": "uuid"
+        },
+        "tipo_estabelecimento": {
+          "type": "text"
+        },
+        "nome_servico": {
+          "type": "text"
+        },
+        "duracao_minutos": {
+          "type": "double precision"
+        },
+        "valor": {
+          "type": "text"
+        },
+        "profissional_padrao": {
+          "type": "text"
+        },
+        "icone": {
+          "type": "text"
+        },
+        "descricao": {
+          "type": "text"
+        },
+        "createdAt": {
+          "type": "timestamp without time zone"
+        },
+        "updatedAt": {
+          "type": "timestamp without time zone"
+        }
+      }
+    },
+    "storage.privateFiles": {
+      "schema": "storage",
+      "name": "privateFiles",
+      "columns": {
+        "path": {
+          "type": "text"
+        },
+        "prefix": {
+          "type": "text"
+        },
+        "name": {
+          "type": "text"
+        },
+        "ext": {
+          "type": "text"
+        },
+        "type": {
+          "type": "text"
+        },
+        "size": {
+          "type": "bigint"
+        },
+        "tags": {
+          "type": "jsonb"
+        },
+        "signedUploadUrl": {
+          "type": "text"
+        },
+        "signedUploadUrlExpiresAt": {
+          "type": "timestamp with time zone"
+        },
+        "createdAt": {
+          "type": "timestamp with time zone"
+        },
+        "updatedAt": {
+          "type": "timestamp with time zone"
+        }
+      }
+    },
+    "storage.publicFiles": {
+      "schema": "storage",
+      "name": "publicFiles",
+      "columns": {
+        "path": {
+          "type": "text"
+        },
+        "prefix": {
+          "type": "text"
+        },
+        "name": {
+          "type": "text"
+        },
+        "ext": {
+          "type": "text"
+        },
+        "type": {
+          "type": "text"
+        },
+        "size": {
+          "type": "bigint"
+        },
+        "tags": {
+          "type": "jsonb"
+        },
+        "signedUploadUrl": {
+          "type": "text"
+        },
+        "signedUploadUrlExpiresAt": {
+          "type": "timestamp with time zone"
+        },
+        "createdAt": {
+          "type": "timestamp with time zone"
+        },
+        "updatedAt": {
+          "type": "timestamp with time zone"
+        }
+      }
+    }
+  }
+}

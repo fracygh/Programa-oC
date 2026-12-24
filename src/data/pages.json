@@ -1,0 +1,435 @@
+{
+  "04f8f907-16aa-4a60-887c-8875dcb2cd48": {
+    "id": "04f8f907-16aa-4a60-887c-8875dcb2cd48",
+    "paths": {
+      "pt": "login-2",
+      "default": "login-2"
+    }
+  },
+  "334c5e6b-5797-4142-916c-254fa81583de": {
+    "id": "334c5e6b-5797-4142-916c-254fa81583de",
+    "paths": {
+      "pt": "create-product",
+      "default": "create-product"
+    }
+  },
+  "ca47bf5b-729a-4a9f-ac1a-0f683018709c": {
+    "id": "ca47bf5b-729a-4a9f-ac1a-0f683018709c",
+    "paths": {
+      "pt": "cards",
+      "default": "cards"
+    }
+  },
+  "51acc13f-a2fd-421e-a432-393056b205b9": {
+    "id": "51acc13f-a2fd-421e-a432-393056b205b9",
+    "paths": {
+      "pt": "blog",
+      "default": "blog"
+    }
+  },
+  "ecb8167c-7b4a-4d84-986e-beb4b3ab4069": {
+    "id": "ecb8167c-7b4a-4d84-986e-beb4b3ab4069",
+    "paths": {
+      "pt": "sign-up-legacy",
+      "default": "sign-up-legacy"
+    }
+  },
+  "89b3b4df-b4f8-4b95-bb54-c5184f05bcc1": {
+    "id": "89b3b4df-b4f8-4b95-bb54-c5184f05bcc1",
+    "paths": {
+      "pt": "details-page",
+      "default": "details-page"
+    }
+  },
+  "2b8253f8-769e-4afa-9f5c-f94d7494efe4": {
+    "id": "2b8253f8-769e-4afa-9f5c-f94d7494efe4",
+    "paths": {
+      "pt": "financeiro/novo-lancamento",
+      "default": "financeiro/novo-lancamento"
+    }
+  },
+  "349721a7-3118-43bd-b962-f6f03425d245": {
+    "id": "349721a7-3118-43bd-b962-f6f03425d245",
+    "paths": {
+      "pt": "assinatura-essencial",
+      "default": "assinatura-essencial"
+    }
+  },
+  "f7dabff6-22bf-4207-a6fd-f7936f731a89": {
+    "id": "f7dabff6-22bf-4207-a6fd-f7936f731a89",
+    "paths": {
+      "pt": "simulador",
+      "default": "simulador"
+    }
+  },
+  "58200323-ec43-4bbf-905b-9f4bb98f5768": {
+    "id": "58200323-ec43-4bbf-905b-9f4bb98f5768",
+    "paths": {
+      "pt": "admin-master",
+      "default": "admin-master"
+    }
+  },
+  "4104a4d5-a275-4959-aaf3-c982bd02dfdf": {
+    "id": "4104a4d5-a275-4959-aaf3-c982bd02dfdf",
+    "paths": {
+      "pt": "kanban-board-page",
+      "default": "kanban-board-page"
+    }
+  },
+  "3da11a91-5e59-4aee-8e08-f728c3e1f028": {
+    "id": "3da11a91-5e59-4aee-8e08-f728c3e1f028",
+    "paths": {
+      "pt": "recuperar-senha",
+      "default": "recuperar-senha"
+    }
+  },
+  "3774f4af-3861-40e4-b83e-7a521ee5603c": {
+    "id": "3774f4af-3861-40e4-b83e-7a521ee5603c",
+    "paths": {
+      "pt": "inventario-ti/nova-manutencao",
+      "default": "inventario-ti/nova-manutencao"
+    }
+  },
+  "eafff71f-bae1-48bf-91c5-0f2ab286966c": {
+    "id": "eafff71f-bae1-48bf-91c5-0f2ab286966c",
+    "paths": {
+      "pt": "create-user-page",
+      "default": "create-user-page"
+    }
+  },
+  "554584c2-96b5-402f-b6d9-45e3e3a8840f": {
+    "id": "554584c2-96b5-402f-b6d9-45e3e3a8840f",
+    "paths": {
+      "pt": "profile-page",
+      "default": "profile-page"
+    }
+  },
+  "b35027d3-ecb4-458e-93c2-15abc8c43f1f": {
+    "id": "b35027d3-ecb4-458e-93c2-15abc8c43f1f",
+    "paths": {
+      "pt": "order-success-page",
+      "default": "order-success-page"
+    }
+  },
+  "958bdc10-5766-4973-96e9-6e468a1ae430": {
+    "id": "958bdc10-5766-4973-96e9-6e468a1ae430",
+    "paths": {
+      "pt": "home",
+      "default": "home"
+    }
+  },
+  "08bd37d3-198f-438d-9494-f8dd15cf846d": {
+    "id": "08bd37d3-198f-438d-9494-f8dd15cf846d",
+    "paths": {
+      "default": "marca/empresa/{{empresa_id|}}"
+    }
+  },
+  "6509e9d4-876f-4966-b77c-bf741ffba1f4": {
+    "id": "6509e9d4-876f-4966-b77c-bf741ffba1f4",
+    "paths": {
+      "pt": "planos",
+      "default": "planos"
+    }
+  },
+  "46e3ca84-cccd-4951-abba-b50549fc5cfd": {
+    "id": "46e3ca84-cccd-4951-abba-b50549fc5cfd",
+    "paths": {
+      "pt": "financeiro/conectar-malvo-teste",
+      "default": "financeiro/conectar-malvo-teste"
+    }
+  },
+  "91245e45-ccdb-4084-a593-27d36bbde1b2": {
+    "id": "91245e45-ccdb-4084-a593-27d36bbde1b2",
+    "paths": {
+      "pt": "clientes",
+      "default": "clientes"
+    }
+  },
+  "8405d622-2c30-496b-b9c4-9a9f20207b29": {
+    "id": "8405d622-2c30-496b-b9c4-9a9f20207b29",
+    "paths": {
+      "pt": "onboarding",
+      "default": "onboarding"
+    }
+  },
+  "4101ca28-797a-4bfb-9904-f91d031c19f0": {
+    "id": "4101ca28-797a-4bfb-9904-f91d031c19f0",
+    "paths": {
+      "pt": "payment-page",
+      "default": "payment-page"
+    }
+  },
+  "3716b7db-75a3-44d2-a098-009d46328628": {
+    "id": "3716b7db-75a3-44d2-a098-009d46328628",
+    "paths": {
+      "pt": "assinatura-financas-pessoais",
+      "default": "assinatura-financas-pessoais"
+    }
+  },
+  "4f8214f3-ea82-47ef-a270-4a05ee88dca7": {
+    "id": "4f8214f3-ea82-47ef-a270-4a05ee88dca7",
+    "paths": {
+      "default": "marca"
+    }
+  },
+  "a5f4cd91-8107-44b7-b93b-ce3b0b086290": {
+    "id": "a5f4cd91-8107-44b7-b93b-ce3b0b086290",
+    "paths": {
+      "pt": "notificacoes",
+      "default": "notificacoes"
+    }
+  },
+  "02a001c7-4412-44fc-814d-5c8d812efda3": {
+    "id": "02a001c7-4412-44fc-814d-5c8d812efda3",
+    "paths": {
+      "pt": "email",
+      "default": "email"
+    }
+  },
+  "3aad679f-67ad-45a3-9566-4594cd12c148": {
+    "id": "3aad679f-67ad-45a3-9566-4594cd12c148",
+    "paths": {
+      "pt": "financeiro",
+      "default": "financeiro"
+    }
+  },
+  "31cccca6-ba31-4c8e-adce-f65124d2a14f": {
+    "id": "31cccca6-ba31-4c8e-adce-f65124d2a14f",
+    "paths": {
+      "pt": "assinatura-tudo-ilimitado",
+      "default": "assinatura-tudo-ilimitado"
+    }
+  },
+  "a6e03c56-87d9-4b5e-ba8d-20c22f66c5a2": {
+    "id": "a6e03c56-87d9-4b5e-ba8d-20c22f66c5a2",
+    "paths": {
+      "pt": "financeiro/efi",
+      "default": "financeiro/efi"
+    }
+  },
+  "7c4c32bf-46d0-4150-ae0d-be033ffdb0dc": {
+    "id": "7c4c32bf-46d0-4150-ae0d-be033ffdb0dc",
+    "paths": {
+      "default": "rh"
+    }
+  },
+  "262a2289-8024-4abf-b0cb-1af61bb804f5": {
+    "id": "262a2289-8024-4abf-b0cb-1af61bb804f5",
+    "paths": {
+      "pt": "login",
+      "default": "login"
+    }
+  },
+  "a432efe7-aa29-411e-95f8-eec72ce239d8": {
+    "id": "a432efe7-aa29-411e-95f8-eec72ce239d8",
+    "paths": {
+      "pt": "pessoal",
+      "default": "pessoal"
+    }
+  },
+  "cf030d00-38b9-4454-ac8a-3ee8b91402fc": {
+    "id": "cf030d00-38b9-4454-ac8a-3ee8b91402fc",
+    "paths": {
+      "pt": "apresentacao",
+      "default": "apresentacao"
+    },
+    "isHomePage": true
+  },
+  "1b4a4fb9-6078-43b5-93ff-f90f1992b5a7": {
+    "id": "1b4a4fb9-6078-43b5-93ff-f90f1992b5a7",
+    "paths": {
+      "pt": "estoque/novo-produto",
+      "default": "estoque/novo-produto"
+    }
+  },
+  "07710efd-82ec-4097-b3ac-8f3e9781c353": {
+    "id": "07710efd-82ec-4097-b3ac-8f3e9781c353",
+    "paths": {
+      "pt": "financeiro/conectar-efi",
+      "default": "financeiro/conectar-efi"
+    }
+  },
+  "bfcedb08-aa63-4cf2-88c6-d83e68c7c8a2": {
+    "id": "bfcedb08-aa63-4cf2-88c6-d83e68c7c8a2",
+    "paths": {
+      "pt": "termos",
+      "default": "termos"
+    }
+  },
+  "8b6b578a-7a93-421c-b8cb-24620d5132d7": {
+    "id": "8b6b578a-7a93-421c-b8cb-24620d5132d7",
+    "paths": {
+      "pt": "cadastro",
+      "default": "cadastro"
+    }
+  },
+  "e33c3250-10b6-4919-9083-49eca770f39a": {
+    "id": "e33c3250-10b6-4919-9083-49eca770f39a",
+    "paths": {
+      "pt": "edit-user-page",
+      "default": "edit-user-page"
+    }
+  },
+  "ad97dbdc-534c-4748-83fd-fb963204f2d8": {
+    "id": "ad97dbdc-534c-4748-83fd-fb963204f2d8",
+    "paths": {
+      "default": "financeiro/fiscal"
+    }
+  },
+  "9028ce68-5767-4bad-a188-9a9214816321": {
+    "id": "9028ce68-5767-4bad-a188-9a9214816321",
+    "paths": {
+      "pt": "inventario-ti/novo-ativo",
+      "default": "inventario-ti/novo-ativo"
+    }
+  },
+  "11d8cb35-7bff-4e84-a522-fb4fdfb5619d": {
+    "id": "11d8cb35-7bff-4e84-a522-fb4fdfb5619d",
+    "paths": {
+      "pt": "edit-product",
+      "default": "edit-product"
+    }
+  },
+  "24c9e03d-efcc-4664-8c83-30f8c8fd5ad5": {
+    "id": "24c9e03d-efcc-4664-8c83-30f8c8fd5ad5",
+    "paths": {
+      "pt": "estoque",
+      "default": "estoque"
+    }
+  },
+  "5f770d3e-b3d8-4be9-88a5-f610165793c2": {
+    "id": "5f770d3e-b3d8-4be9-88a5-f610165793c2",
+    "paths": {
+      "pt": "tour-details",
+      "default": "tour-details"
+    }
+  },
+  "d3a8fe2c-744e-4bc1-aec7-149d7aec5553": {
+    "id": "d3a8fe2c-744e-4bc1-aec7-149d7aec5553",
+    "paths": {
+      "default": "minha-conta"
+    }
+  },
+  "d451f8de-9ce0-495a-b0c2-861300ab8389": {
+    "id": "d451f8de-9ce0-495a-b0c2-861300ab8389",
+    "paths": {
+      "pt": "forgot-password-2",
+      "default": "forgot-password-2"
+    }
+  },
+  "f9a5417a-2a3b-445e-aa57-61c4230751b6": {
+    "id": "f9a5417a-2a3b-445e-aa57-61c4230751b6",
+    "paths": {
+      "pt": "estoque/registrar-movimentacao",
+      "default": "estoque/registrar-movimentacao"
+    }
+  },
+  "b7079e12-940a-41ea-9e8f-277beacab1c8": {
+    "id": "b7079e12-940a-41ea-9e8f-277beacab1c8",
+    "paths": {
+      "default": "suporte"
+    }
+  },
+  "91190e9f-633f-4f69-bc8f-e5a7502c764e": {
+    "id": "91190e9f-633f-4f69-bc8f-e5a7502c764e",
+    "paths": {
+      "default": "suporte/equipe"
+    }
+  },
+  "b4f61d06-7a8f-4ffe-ad0b-01df4ef7d3c7": {
+    "id": "b4f61d06-7a8f-4ffe-ad0b-01df4ef7d3c7",
+    "paths": {
+      "pt": "exclusao-de-dados",
+      "default": "exclusao-de-dados"
+    }
+  },
+  "01aa7968-cdef-442e-99a4-02316d4ad709": {
+    "id": "01aa7968-cdef-442e-99a4-02316d4ad709",
+    "paths": {
+      "pt": "tutoriais",
+      "default": "tutoriais"
+    }
+  },
+  "6c8c0ff1-0a8e-4cc9-96a5-1d9d76e00054": {
+    "id": "6c8c0ff1-0a8e-4cc9-96a5-1d9d76e00054",
+    "paths": {
+      "pt": "inventario-ti",
+      "default": "inventario-ti"
+    }
+  },
+  "f74a6061-657f-4667-a41c-9ff0beec1c6e": {
+    "id": "f74a6061-657f-4667-a41c-9ff0beec1c6e",
+    "paths": {
+      "pt": "termos-e-condicoes",
+      "default": "termos-e-condicoes"
+    }
+  },
+  "24510898-4f07-4e2f-8547-ae87af3abc35": {
+    "id": "24510898-4f07-4e2f-8547-ae87af3abc35",
+    "paths": {
+      "pt": "calendar",
+      "default": "calendar"
+    }
+  },
+  "4f361d67-d6f2-4ce2-8d86-db265ada0718": {
+    "id": "4f361d67-d6f2-4ce2-8d86-db265ada0718",
+    "paths": {
+      "pt": "account-page",
+      "default": "account-page"
+    }
+  },
+  "8b2b7206-3866-49c9-9c63-89dc5af1fe54": {
+    "id": "8b2b7206-3866-49c9-9c63-89dc5af1fe54",
+    "paths": {
+      "default": "rh/empresa/{{empresa_id|}}"
+    }
+  },
+  "a0da4fa4-237f-4cde-8ff4-7d2df9deb996": {
+    "id": "a0da4fa4-237f-4cde-8ff4-7d2df9deb996",
+    "paths": {
+      "en": "assinaturas/teste-stripe",
+      "default": "assinaturas/teste-stripe"
+    }
+  },
+  "f0f6f20c-c5f2-4695-b025-caad906103fa": {
+    "id": "f0f6f20c-c5f2-4695-b025-caad906103fa",
+    "paths": {
+      "pt": "agendamento",
+      "default": "agendamento"
+    }
+  },
+  "881468ee-a85b-43b8-8fad-c418f48954aa": {
+    "id": "881468ee-a85b-43b8-8fad-c418f48954aa",
+    "paths": {
+      "pt": "inventario-ti/novo-emprestimo",
+      "default": "inventario-ti/novo-emprestimo"
+    }
+  },
+  "9b7731c7-5809-4c4c-b6b3-a7c98c70322c": {
+    "id": "9b7731c7-5809-4c4c-b6b3-a7c98c70322c",
+    "paths": {
+      "pt": "chatbot",
+      "default": "chatbot"
+    }
+  },
+  "bcbb24bd-2be3-4411-8ad4-b81efd7e36bb": {
+    "id": "bcbb24bd-2be3-4411-8ad4-b81efd7e36bb",
+    "paths": {
+      "pt": "graphs-dummy",
+      "default": "graphs-dummy"
+    }
+  },
+  "28b29384-3948-4ecf-8380-4c19e3e31905": {
+    "id": "28b29384-3948-4ecf-8380-4c19e3e31905",
+    "paths": {
+      "default": "en/login"
+    }
+  },
+  "5557b078-e0b6-4c29-80cb-2c6ccfed1fd3": {
+    "id": "5557b078-e0b6-4c29-80cb-2c6ccfed1fd3",
+    "paths": {
+      "pt": "estoque/movimentacao",
+      "default": "estoque/movimentacao"
+    }
+  }
+}

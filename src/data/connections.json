@@ -1,0 +1,183 @@
+{
+  "f134de75-ad33-4646-a266-86d5685a73f3": {
+    "id": "f134de75-ad33-4646-a266-86d5685a73f3",
+    "integration": "googledocs",
+    "config": {
+      "privateKey": {
+        "__envVariableKey": "GOOGLE_DOCS_SERVICE_ACCOUNT_PRIVATE_KEY"
+      },
+      "clientEmail": {
+        "__envVariableKey": "GOOGLE_DOCS_SERVICE_ACCOUNT_EMAIL"
+      }
+    }
+  },
+  "7df6daca-34f5-4287-a6c9-5f0b77b15294": {
+    "id": "7df6daca-34f5-4287-a6c9-5f0b77b15294",
+    "integration": "googlecalendar",
+    "config": {
+      "privateKey": {
+        "__envVariableKey": "GOOGLE_CALENDAR_SERVICE_ACCOUNT_PRIVATE_KEY"
+      },
+      "clientEmail": {
+        "__envVariableKey": "GOOGLE_CALENDAR_SERVICE_ACCOUNT_EMAIL"
+      }
+    }
+  },
+  "a3a38ac1-ac72-4346-9bc6-c13804a075be": {
+    "id": "a3a38ac1-ac72-4346-9bc6-c13804a075be",
+    "integration": "googlesheets",
+    "config": {
+      "privateKey": {
+        "__envVariableKey": "GOOGLE_SHEETS_SERVICE_ACCOUNT_PRIVATE_KEY"
+      },
+      "clientEmail": {
+        "__envVariableKey": "GOOGLE_SHEETS_SERVICE_ACCOUNT_EMAIL"
+      }
+    }
+  },
+  "b04b8870-ba34-4c13-8ef3-b911272cf62f": {
+    "id": "b04b8870-ba34-4c13-8ef3-b911272cf62f",
+    "integration": "googleanalytics",
+    "config": {
+      "privateKey": {
+        "__envVariableKey": "GOOGLE_ANALYTICS_SERVICE_ACCOUNT_PRIVATE_KEY"
+      },
+      "clientEmail": {
+        "__envVariableKey": "GOOGLE_ANALYTICS_SERVICE_ACCOUNT_EMAIL"
+      }
+    }
+  },
+  "c297848c-bb7c-47d2-9ff9-149b5571ed8b": {
+    "id": "c297848c-bb7c-47d2-9ff9-149b5571ed8b",
+    "integration": "make",
+    "config": {
+      "zone": {
+        "__envVariableKey": "MAKE_ZONE"
+      },
+      "apiKey": {
+        "__envVariableKey": "MAKE_API_KEY"
+      }
+    }
+  },
+  "4fc31e9b-bbd5-4450-908b-6ca498112568": {
+    "id": "4fc31e9b-bbd5-4450-908b-6ca498112568",
+    "integration": "stripe",
+    "config": {
+      "webhookPath": {
+        "__envVariableKey": "STRIPE_WEBHOOK_ENDPOINT"
+      },
+      "publicApiKey": {
+        "__envVariableKey": "STRIPE_PUBLISHABLE_KEY_1"
+      },
+      "secretApiKey": {
+        "__envVariableKey": "STRIPE_SECRET_KEY_1"
+      },
+      "webhookEnabled": {
+        "__envVariableKey": "STRIPE_WEBHOOK_ENABLE"
+      },
+      "webhookSecretKey": {
+        "__envVariableKey": "STRIPE_WEBHOOK_SECRET_KEY"
+      }
+    }
+  },
+  "6d04421b-c334-42d1-a297-18247eb4831a": {
+    "id": "6d04421b-c334-42d1-a297-18247eb4831a",
+    "integration": "resend",
+    "config": {
+      "apiKey": {
+        "__envVariableKey": "RESEND_API_KEY"
+      }
+    }
+  },
+  "1a14f7b2-2d6e-495f-8d02-13310ad83b65": {
+    "id": "1a14f7b2-2d6e-495f-8d02-13310ad83b65",
+    "integration": "supabase",
+    "config": {
+      "branchRef": {
+        "__envVariableKey": "SUPABASE_PROJECT_BRANCH_REF_1"
+      },
+      "secretKey": {
+        "__envVariableKey": "SUPABASE_SECRET_KEY_1"
+      },
+      "projectRef": {
+        "__envVariableKey": "SUPABASE_PROJECT_REF_1"
+      },
+      "accessToken": {
+        "__envVariableKey": "SUPABASE_ACCESS_TOKEN_1"
+      },
+      "secretKeyId": {
+        "editorValue": "f7ca60f0-ab1f-49bf-b660-ef4e5616784f",
+        "stagingValue": "",
+        "productionValue": "dc497439-ed1d-46c8-b9ee-c03d951bd4ce"
+      },
+      "customDomain": {
+        "__envVariableKey": "SUPABASE_CUSTOM_DOMAIN_1"
+      },
+      "refreshToken": {
+        "__envVariableKey": "SUPABASE_REFRESH_TOKEN_1"
+      },
+      "publishableKey": {
+        "__envVariableKey": "SUPABASE_PUBLISHABLE_KEY_1"
+      }
+    }
+  },
+  "94ec2fb6-fd8f-495c-ac15-3159ba9ba61e": {
+    "id": "94ec2fb6-fd8f-495c-ac15-3159ba9ba61e",
+    "integration": "whatsapp",
+    "config": {
+      "appSecret": {
+        "__envVariableKey": "WHATSAPP_APP_SECRET"
+      },
+      "accessToken": {
+        "__envVariableKey": "WHATSAPP_ACCESS_TOKEN"
+      },
+      "verifyToken": {
+        "__envVariableKey": "WHATSAPP_VERIFY_TOKEN"
+      },
+      "webhookPath": {
+        "__envVariableKey": "WHATSAPP_WEBHOOK_PATH"
+      },
+      "phoneNumberId": {
+        "__envVariableKey": "WHATSAPP_PHONE_NUMBER_ID"
+      },
+      "webhookEnabled": {
+        "__envVariableKey": "WHATSAPP_WEBHOOK_ENABLED"
+      },
+      "businessAccountId": {
+        "__envVariableKey": "WHATSAPP_BUSINESS_ACCOUNT_ID"
+      }
+    }
+  },
+  "004a312a-9504-4c57-b567-5784707f0092": {
+    "id": "004a312a-9504-4c57-b567-5784707f0092",
+    "integration": "supabase",
+    "config": {
+      "branchRef": {
+        "__envVariableKey": "SUPABASE_PROJECT_BRANCH_REF"
+      },
+      "secretKey": {
+        "__envVariableKey": "SUPABASE_SECRET_KEY"
+      },
+      "projectRef": {
+        "__envVariableKey": "SUPABASE_PROJECT_REF"
+      },
+      "accessToken": {
+        "__envVariableKey": "SUPABASE_ACCESS_TOKEN"
+      },
+      "secretKeyId": {
+        "editorValue": "",
+        "stagingValue": "",
+        "productionValue": "f7ca60f0-ab1f-49bf-b660-ef4e5616784f"
+      },
+      "customDomain": {
+        "__envVariableKey": "SUPABASE_CUSTOM_DOMAIN"
+      },
+      "refreshToken": {
+        "__envVariableKey": "SUPABASE_REFRESH_TOKEN"
+      },
+      "publishableKey": {
+        "__envVariableKey": "SUPABASE_PUBLISHABLE_KEY"
+      }
+    }
+  }
+}

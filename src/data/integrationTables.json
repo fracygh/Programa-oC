@@ -1,0 +1,10 @@
+{
+  "e5f573c0-323b-4bbe-91f4-faf9ee274676": {
+    "id": "e5f573c0-323b-4bbe-91f4-faf9ee274676",
+    "connectionId": null,
+    "integration": "supabase",
+    "config": {
+      "table": "assinaturas"
+    }
+  }
+}

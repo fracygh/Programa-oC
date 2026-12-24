@@ -1,0 +1,1248 @@
+{
+  "7205f448-7e2f-4c37-baae-4350ca5c499e": {
+    "id": "7205f448-7e2f-4c37-baae-4350ca5c499e",
+    "tableId": "e71f1240-9544-4b2a-a785-f88d268ddeff",
+    "parameters": [],
+    "security": {
+      "accessRule": "authenticated"
+    },
+    "config": {
+      "sort": [
+        {
+          "field": [
+            "criado_em"
+          ],
+          "direction": "DESC"
+        }
+      ],
+      "count": "exact",
+      "limit": 25,
+      "columns": {
+        "id": true,
+        "email": true,
+        "status": true,
+        "telefone": true,
+        "criado_em": true,
+        "documento": true,
+        "nome_titular": true,
+        "termo_aceito": true,
+        "termo_versao": true,
+        "atualizado_em": true,
+        "subscription_id": true,
+        "termo_aceito_em": true,
+        "client_request_id": true
+      }
+    }
+  },
+  "734f0de5-af66-447d-8d5a-8326b99de493": {
+    "id": "734f0de5-af66-447d-8d5a-8326b99de493",
+    "tableId": "3a77c823-de5c-41f9-ac12-affd965e7650",
+    "parameters": [],
+    "security": {
+      "accessRule": "authenticated"
+    },
+    "config": {
+      "sort": [
+        {
+          "field": [
+            "created_at"
+          ],
+          "direction": "DESC"
+        }
+      ],
+      "count": "exact",
+      "limit": 50,
+      "columns": {
+        "id": true,
+        "tipo": true,
+        "valor": true,
+        "origem": true,
+        "status": true,
+        "categoria": true,
+        "descricao": true,
+        "origem_id": true,
+        "created_at": true,
+        "contraparte": true,
+        "observacoes": true,
+        "data_pagamento": true,
+        "data_vencimento": true
+      },
+      "filters": {
+        "link": "$and",
+        "conditions": [
+          {
+            "field": [
+              "categoria"
+            ],
+            "value": "Boletos Emitidos",
+            "operator": "$eq"
+          },
+          {
+            "field": [
+              "origem_id"
+            ],
+            "value": "",
+            "operator": "$ne:null"
+          }
+        ]
+      }
+    }
+  },
+  "c5d729b6-3f58-4136-9131-8840e4bd62ca": {
+    "id": "c5d729b6-3f58-4136-9131-8840e4bd62ca",
+    "tableId": null,
+    "parameters": [],
+    "security": {
+      "accessRule": "public"
+    },
+    "config": {
+      "sort": [
+        {
+          "key": "tag",
+          "direction": "ASC"
+        }
+      ],
+      "table": "ativos_ti",
+      "columns": {
+        "id": true,
+        "tag": true,
+        "nome": true,
+        "valor": true,
+        "status": true,
+        "createdAt": true,
+        "updatedAt": true,
+        "fabricante": true,
+        "observacoes": true,
+        "departamento": true,
+        "numero_serie": true,
+        "garantia_vencimento": true,
+        "usuario_responsavel": true
+      },
+      "filters": {
+        "link": "$and",
+        "conditions": []
+      }
+    }
+  },
+  "35f3b3c4-e289-4363-969a-8d315de2a157": {
+    "id": "35f3b3c4-e289-4363-969a-8d315de2a157",
+    "tableId": null,
+    "parameters": [],
+    "security": {
+      "accessRule": "public"
+    },
+    "config": {
+      "sort": [
+        {
+          "key": "data_agendada",
+          "direction": "DESC"
+        }
+      ],
+      "table": "manutencoes_ti",
+      "columns": {
+        "id": true,
+        "tipo": true,
+        "status": true,
+        "ativo_tag": true,
+        "createdAt": true,
+        "descricao": true,
+        "updatedAt": true,
+        "nome_ativo": true,
+        "prioridade": true,
+        "data_agendada": true,
+        "custo_estimado": true
+      },
+      "filters": {
+        "link": "$and",
+        "conditions": []
+      }
+    }
+  },
+  "64bda081-66d1-4210-abe4-8f16aa3c88dc": {
+    "id": "64bda081-66d1-4210-abe4-8f16aa3c88dc",
+    "tableId": "c401baf6-d619-47b6-956e-e96c3310e750",
+    "parameters": [],
+    "security": {
+      "accessRule": "authenticated"
+    },
+    "config": {
+      "sort": [
+        {
+          "field": [
+            "data_vencimento"
+          ],
+          "direction": "ASC"
+        }
+      ],
+      "count": "exact",
+      "limit": 100,
+      "columns": "*"
+    }
+  },
+  "e5be0717-2a29-47ad-8c12-c624eefb630f": {
+    "id": "e5be0717-2a29-47ad-8c12-c624eefb630f",
+    "tableId": "e0137207-ab8e-49f9-abe1-102b600273b5",
+    "parameters": [],
+    "security": {
+      "accessRule": "authenticated"
+    },
+    "config": {
+      "sort": [
+        {
+          "field": [
+            "data_prevista_devolucao"
+          ],
+          "direction": "ASC"
+        }
+      ],
+      "count": "exact",
+      "limit": 100,
+      "columns": "*"
+    }
+  },
+  "cde4009c-d251-4487-9e16-6c825fb316f4": {
+    "id": "cde4009c-d251-4487-9e16-6c825fb316f4",
+    "tableId": "5077292a-9690-4842-93e5-218f5e077376",
+    "parameters": [],
+    "security": {
+      "accessRule": "authenticated"
+    },
+    "config": {
+      "sort": [
+        {
+          "field": [
+            "created_at"
+          ],
+          "direction": "DESC"
+        }
+      ],
+      "count": "exact",
+      "limit": 50,
+      "columns": "*"
+    }
+  },
+  "9406e11c-7ccd-446c-91f4-6b5b207d806e": {
+    "id": "9406e11c-7ccd-446c-91f4-6b5b207d806e",
+    "tableId": "238a14ce-cb40-4634-bd3f-fce248d0693f",
+    "parameters": [],
+    "security": {
+      "accessRule": "authenticated"
+    },
+    "config": {
+      "sort": [
+        {
+          "field": [
+            "created_at"
+          ],
+          "direction": "DESC"
+        }
+      ],
+      "count": "exact",
+      "limit": 100,
+      "columns": "*"
+    }
+  },
+  "49633fbc-4b6d-43f1-9be5-06670c8ff718": {
+    "id": "49633fbc-4b6d-43f1-9be5-06670c8ff718",
+    "tableId": "25468219-79b2-44bc-a338-5285795a2575",
+    "parameters": [],
+    "security": {
+      "accessRule": "authenticated"
+    },
+    "config": {
+      "sort": [
+        {
+          "field": [
+            "created_at"
+          ],
+          "direction": "DESC"
+        }
+      ],
+      "count": "exact",
+      "limit": 200,
+      "columns": "*"
+    }
+  },
+  "d7d42571-7c9b-4fd4-a97e-fa7833d9d9c2": {
+    "id": "d7d42571-7c9b-4fd4-a97e-fa7833d9d9c2",
+    "tableId": "3b3ecf81-49db-49b2-ab47-9e855ee13b5c",
+    "parameters": [],
+    "security": {
+      "accessRule": "authenticated"
+    },
+    "config": {
+      "sort": [
+        {
+          "field": [
+            "data_agendada"
+          ],
+          "direction": "ASC"
+        }
+      ],
+      "count": "exact",
+      "limit": 100,
+      "columns": "*"
+    }
+  },
+  "db4f2f3d-9c91-4729-b990-4e0e45d9fba8": {
+    "id": "db4f2f3d-9c91-4729-b990-4e0e45d9fba8",
+    "tableId": null,
+    "parameters": [],
+    "security": {
+      "accessRule": "authenticated"
+    },
+    "config": {
+      "sort": [
+        {
+          "key": "tag",
+          "direction": "ASC"
+        }
+      ],
+      "table": "ativos_ti",
+      "columns": {
+        "id": true,
+        "tag": true,
+        "nome": true,
+        "valor": true,
+        "status": true,
+        "createdAt": true,
+        "updatedAt": true,
+        "fabricante": true,
+        "observacoes": true,
+        "departamento": true,
+        "numero_serie": true,
+        "garantia_vencimento": true,
+        "usuario_responsavel": true
+      },
+      "filters": {
+        "link": "$and",
+        "conditions": [
+          {
+            "field": "categoria",
+            "value": "Computadores",
+            "operator": "$eq"
+          }
+        ]
+      }
+    }
+  },
+  "fc7f035d-eb15-445d-9f85-2f633af645d9": {
+    "id": "fc7f035d-eb15-445d-9f85-2f633af645d9",
+    "tableId": null,
+    "parameters": [],
+    "security": {
+      "accessRule": "authenticated"
+    },
+    "config": {
+      "sort": [
+        {
+          "key": "tag",
+          "direction": "ASC"
+        }
+      ],
+      "table": "ativos_ti",
+      "columns": {
+        "id": true,
+        "tag": true,
+        "nome": true,
+        "valor": true,
+        "status": true,
+        "createdAt": true,
+        "updatedAt": true,
+        "fabricante": true,
+        "observacoes": true,
+        "departamento": true,
+        "numero_serie": true,
+        "garantia_vencimento": true,
+        "usuario_responsavel": true
+      },
+      "filters": {
+        "link": "$and",
+        "conditions": [
+          {
+            "field": "categoria",
+            "value": "Licenças",
+            "operator": "$eq"
+          }
+        ]
+      }
+    }
+  },
+  "a03d534f-224e-4571-beb2-fa5c04582497": {
+    "id": "a03d534f-224e-4571-beb2-fa5c04582497",
+    "tableId": null,
+    "parameters": [],
+    "security": {
+      "accessRule": "public"
+    },
+    "config": {
+      "sort": [
+        {
+          "key": "tipo_estabelecimento",
+          "direction": "ASC"
+        },
+        {
+          "key": "nome_servico",
+          "direction": "ASC"
+        }
+      ],
+      "table": "servicos_agendamento",
+      "columns": {
+        "id": true,
+        "icone": true,
+        "valor": true,
+        "createdAt": true,
+        "descricao": true,
+        "updatedAt": true,
+        "nome_servico": true,
+        "duracao_minutos": true,
+        "profissional_padrao": true,
+        "tipo_estabelecimento": true
+      },
+      "filters": {
+        "link": "$and",
+        "conditions": []
+      }
+    }
+  },
+  "b19a7891-4c6b-482b-998f-6e8687cce2bb": {
+    "id": "b19a7891-4c6b-482b-998f-6e8687cce2bb",
+    "tableId": null,
+    "parameters": [],
+    "security": {
+      "accessRule": "public"
+    },
+    "config": {
+      "sort": [
+        {
+          "key": "data_emprestimo",
+          "direction": "DESC"
+        }
+      ],
+      "table": "emprestimos_ti",
+      "columns": {
+        "id": true,
+        "status": true,
+        "ativo_tag": true,
+        "createdAt": true,
+        "updatedAt": true,
+        "nome_ativo": true,
+        "colaborador": true,
+        "observacoes": true,
+        "departamento": true,
+        "termo_assinado": true,
+        "data_emprestimo": true,
+        "data_prevista_devolucao": true
+      },
+      "filters": {
+        "link": "$and",
+        "conditions": []
+      }
+    }
+  },
+  "7718b416-fd9d-4816-9cfd-6f102caebc3d": {
+    "id": "7718b416-fd9d-4816-9cfd-6f102caebc3d",
+    "tableId": null,
+    "parameters": [],
+    "security": {
+      "accessRule": "authenticated"
+    },
+    "config": {
+      "sort": [
+        {
+          "key": "tag",
+          "direction": "ASC"
+        }
+      ],
+      "table": "ativos_ti",
+      "columns": {
+        "id": true,
+        "tag": true,
+        "nome": true,
+        "valor": true,
+        "status": true,
+        "createdAt": true,
+        "updatedAt": true,
+        "fabricante": true,
+        "observacoes": true,
+        "departamento": true,
+        "numero_serie": true,
+        "garantia_vencimento": true,
+        "usuario_responsavel": true
+      },
+      "filters": {
+        "link": "$and",
+        "conditions": [
+          {
+            "field": "categoria",
+            "value": "Impressoras",
+            "operator": "$eq"
+          }
+        ]
+      }
+    }
+  },
+  "a6caace1-d4a4-4fcc-8029-a4f0c9561ae7": {
+    "id": "a6caace1-d4a4-4fcc-8029-a4f0c9561ae7",
+    "tableId": null,
+    "parameters": [],
+    "security": {
+      "accessRule": "public"
+    },
+    "config": {
+      "sort": [
+        {
+          "key": "data_agendada",
+          "direction": "ASC"
+        },
+        {
+          "key": "horario_agendado",
+          "direction": "ASC"
+        }
+      ],
+      "table": "agendamentos",
+      "columns": {
+        "id": true,
+        "status": true,
+        "createdAt": true,
+        "protocolo": true,
+        "updatedAt": true,
+        "cliente_cpf": true,
+        "observacoes": true,
+        "cliente_nome": true,
+        "profissional": true,
+        "servico_nome": true,
+        "data_agendada": true,
+        "cliente_whatsapp": true,
+        "horario_agendado": true,
+        "tipo_estabelecimento": true
+      },
+      "filters": {
+        "link": "$and",
+        "conditions": [
+          {
+            "field": "status",
+            "value": "Cancelado",
+            "operator": "$ne"
+          }
+        ]
+      }
+    }
+  },
+  "a143852e-d225-4c26-bf1c-db8df020d518": {
+    "id": "a143852e-d225-4c26-bf1c-db8df020d518",
+    "tableId": null,
+    "parameters": [],
+    "security": {
+      "accessRule": "authenticated"
+    },
+    "config": {
+      "sort": [
+        {
+          "key": "tag",
+          "direction": "ASC"
+        }
+      ],
+      "table": "ativos_ti",
+      "columns": {
+        "id": true,
+        "tag": true,
+        "nome": true,
+        "valor": true,
+        "status": true,
+        "createdAt": true,
+        "updatedAt": true,
+        "fabricante": true,
+        "observacoes": true,
+        "departamento": true,
+        "numero_serie": true,
+        "garantia_vencimento": true,
+        "usuario_responsavel": true
+      },
+      "filters": {
+        "link": "$and",
+        "conditions": [
+          {
+            "field": "categoria",
+            "value": "Monitores",
+            "operator": "$eq"
+          }
+        ]
+      }
+    }
+  },
+  "3f0d28ca-f902-4864-afe4-808cf1fd5be3": {
+    "id": "3f0d28ca-f902-4864-afe4-808cf1fd5be3",
+    "tableId": null,
+    "parameters": [],
+    "security": {
+      "accessRule": "authenticated"
+    },
+    "config": {
+      "sort": [
+        {
+          "key": "tag",
+          "direction": "ASC"
+        }
+      ],
+      "table": "ativos_ti",
+      "columns": {
+        "id": true,
+        "tag": true,
+        "nome": true,
+        "valor": true,
+        "status": true,
+        "createdAt": true,
+        "updatedAt": true,
+        "fabricante": true,
+        "observacoes": true,
+        "departamento": true,
+        "numero_serie": true,
+        "garantia_vencimento": true,
+        "usuario_responsavel": true
+      },
+      "filters": {
+        "link": "$and",
+        "conditions": [
+          {
+            "field": "status",
+            "value": "Em Manutenção",
+            "operator": "$eq"
+          }
+        ]
+      }
+    }
+  },
+  "8e9da2cb-8756-4ab9-bcb5-ae138ad217f1": {
+    "id": "8e9da2cb-8756-4ab9-bcb5-ae138ad217f1",
+    "tableId": null,
+    "parameters": [],
+    "security": {
+      "accessRule": "authenticated"
+    },
+    "config": {
+      "sort": [
+        {
+          "key": "tag",
+          "direction": "ASC"
+        }
+      ],
+      "table": "ativos_ti",
+      "columns": {
+        "id": true,
+        "tag": true,
+        "nome": true,
+        "valor": true,
+        "status": true,
+        "createdAt": true,
+        "updatedAt": true,
+        "fabricante": true,
+        "observacoes": true,
+        "departamento": true,
+        "numero_serie": true,
+        "garantia_vencimento": true,
+        "usuario_responsavel": true
+      },
+      "filters": {
+        "link": "$and",
+        "conditions": [
+          {
+            "field": "status",
+            "value": "Emprestado",
+            "operator": "$eq"
+          }
+        ]
+      }
+    }
+  },
+  "83e102cd-6758-446f-82d2-924a4a9fbb27": {
+    "id": "83e102cd-6758-446f-82d2-924a4a9fbb27",
+    "tableId": "2ccb9a74-c492-4f83-82ce-9afef027f3bb",
+    "parameters": [
+      {
+        "name": "search",
+        "type": "text",
+        "value": ""
+      }
+    ],
+    "security": {
+      "accessRule": "authenticated"
+    },
+    "config": {
+      "sort": [
+        {
+          "field": [
+            "nome"
+          ],
+          "direction": "ASC"
+        }
+      ],
+      "count": "exact",
+      "limit": 200,
+      "columns": "*",
+      "filters": {
+        "link": "$or",
+        "conditions": [
+          {
+            "field": [
+              "nome"
+            ],
+            "value": {
+              "code": "context.parameters['search']",
+              "__wwtype": "f"
+            },
+            "operator": "$iLike:contains",
+            "isEmptyIgnored": true
+          },
+          {
+            "field": [
+              "codigo_barras"
+            ],
+            "value": {
+              "code": "context.parameters['search']",
+              "__wwtype": "f"
+            },
+            "operator": "$iLike:contains",
+            "isEmptyIgnored": true
+          },
+          {
+            "field": [
+              "categoria"
+            ],
+            "value": {
+              "code": "context.parameters['search']",
+              "__wwtype": "f"
+            },
+            "operator": "$iLike:contains",
+            "isEmptyIgnored": true
+          },
+          {
+            "field": [
+              "fornecedor"
+            ],
+            "value": {
+              "code": "context.parameters['search']",
+              "__wwtype": "f"
+            },
+            "operator": "$iLike:contains",
+            "isEmptyIgnored": true
+          }
+        ]
+      }
+    }
+  },
+  "92118398-e846-492d-a791-14bf68a652ad": {
+    "id": "92118398-e846-492d-a791-14bf68a652ad",
+    "tableId": null,
+    "parameters": [],
+    "security": {
+      "accessRule": "public"
+    },
+    "config": {
+      "sort": [
+        {
+          "key": "createdAt",
+          "direction": "DESC"
+        }
+      ],
+      "limit": 50,
+      "table": "assinaturas",
+      "columns": {
+        "id": true,
+        "ciclo": true,
+        "plano": true,
+        "valor": true,
+        "status": true,
+        "gateway": true,
+        "user_id": true,
+        "plano_id": true,
+        "preco_id": true,
+        "createdAt": true,
+        "updatedAt": true,
+        "gateway_id": true,
+        "vencimento": true,
+        "cliente_nome": true,
+        "cliente_email": true,
+        "stripe_status": true,
+        "link_pagamento": true,
+        "pix_copia_cola": true,
+        "cliente_cpf_cnpj": true,
+        "cliente_telefone": true,
+        "metodo_pagamento": true,
+        "periodo_teste_dias": true,
+        "data_primeira_cobranca": true
+      }
+    }
+  },
+  "36b49944-bdfb-4daf-a4e9-4a69356a68bf": {
+    "id": "36b49944-bdfb-4daf-a4e9-4a69356a68bf",
+    "tableId": null,
+    "parameters": [],
+    "security": {
+      "accessRule": "authenticated"
+    },
+    "config": {
+      "sort": [
+        {
+          "key": "createdAt",
+          "direction": "DESC"
+        }
+      ],
+      "limit": 20,
+      "table": "perfis_onboarding",
+      "columns": {
+        "id": true,
+        "cnpj": true,
+        "email": true,
+        "createdAt": true,
+        "profissao": true,
+        "updatedAt": true,
+        "planos_vida": true,
+        "prazo_meses": true,
+        "tipo_perfil": true,
+        "nome_usuario": true,
+        "ramo_empresa": true,
+        "razao_social": true,
+        "renda_mensal": true,
+        "meta_economia": true,
+        "nome_fantasia": true,
+        "diagnostico_ia": true,
+        "gastos_mensais": true,
+        "num_funcionarios": true,
+        "planilhas_geradas": true,
+        "telefone_whatsapp": true,
+        "decisoes_sugeridas": true,
+        "faturamento_mensal": true,
+        "desafios_principais": true,
+        "custo_folha_funcionarios": true
+      },
+      "filters": {
+        "link": "$and",
+        "conditions": [
+          {
+            "field": [
+              "email"
+            ],
+            "value": {
+              "code": "const auth = context.auth || {};\nconst email = String(auth.user?.email || '').trim().toLowerCase();\nif (!auth.isAuthenticated || !auth.user?.id || !email) throw new Error('authenticated_onboarding_email_required');\nreturn email;",
+              "__wwtype": "js"
+            },
+            "operator": "$eq"
+          }
+        ]
+      }
+    }
+  },
+  "dd957bba-34d9-4026-bf0b-76befd9c9bac": {
+    "id": "dd957bba-34d9-4026-bf0b-76befd9c9bac",
+    "tableId": "e5f573c0-323b-4bbe-91f4-faf9ee274676",
+    "parameters": [],
+    "security": {
+      "accessRule": "public"
+    },
+    "config": {
+      "count": "exact",
+      "columns": {
+        "id": true,
+        "plano": true,
+        "status": true,
+        "created_at": true
+      },
+      "filters": {
+        "link": "$and",
+        "conditions": [
+          {
+            "field": [
+              "user_id"
+            ],
+            "value": {
+              "code": "return context.auth?.user?.id || '00000000-0000-0000-0000-000000000000'",
+              "__wwtype": "js"
+            },
+            "operator": "$eq"
+          }
+        ]
+      }
+    }
+  },
+  "1b478b64-8ad4-4379-96cb-77c33bc0b60e": {
+    "id": "1b478b64-8ad4-4379-96cb-77c33bc0b60e",
+    "tableId": null,
+    "parameters": [
+      {
+        "name": "email",
+        "type": "text",
+        "value": ""
+      },
+      {
+        "name": "user_id",
+        "type": "text",
+        "value": ""
+      }
+    ],
+    "security": {
+      "accessRule": "public"
+    },
+    "config": {
+      "sort": [
+        {
+          "key": "createdAt",
+          "direction": "DESC"
+        }
+      ],
+      "table": "assinaturas",
+      "columns": {
+        "id": true,
+        "ciclo": true,
+        "plano": true,
+        "valor": true,
+        "status": true,
+        "gateway": true,
+        "user_id": true,
+        "plano_id": true,
+        "preco_id": true,
+        "createdAt": true,
+        "updatedAt": true,
+        "gateway_id": true,
+        "vencimento": true,
+        "cliente_nome": true,
+        "cliente_email": true,
+        "stripe_status": true,
+        "link_pagamento": true,
+        "pix_copia_cola": true,
+        "cliente_cpf_cnpj": true,
+        "cliente_telefone": true,
+        "metodo_pagamento": true,
+        "periodo_teste_dias": true,
+        "data_primeira_cobranca": true
+      },
+      "filters": {
+        "link": "$or",
+        "conditions": [
+          {
+            "field": "cliente_email",
+            "value": {
+              "code": "return context.parameters?.['email'] || context.auth?.user?.email || ''",
+              "__wwtype": "js"
+            },
+            "operator": "$eq",
+            "isEmptyIgnored": true
+          },
+          {
+            "field": "user_id",
+            "value": {
+              "code": "return context.parameters?.['user_id'] || context.auth?.user?.id || ''",
+              "__wwtype": "js"
+            },
+            "operator": "$eq",
+            "isEmptyIgnored": true
+          }
+        ]
+      }
+    }
+  },
+  "ec085232-de25-4fd9-b323-2d656a6e1bcb": {
+    "id": "ec085232-de25-4fd9-b323-2d656a6e1bcb",
+    "tableId": null,
+    "parameters": [],
+    "security": {
+      "accessRule": "public"
+    },
+    "config": {
+      "sort": [
+        {
+          "key": "createdAt",
+          "direction": "DESC"
+        }
+      ],
+      "limit": 50,
+      "table": "boletos_dda",
+      "columns": {
+        "id": true,
+        "valor": true,
+        "status": true,
+        "user_id": true,
+        "createdAt": true,
+        "descricao": true,
+        "updatedAt": true,
+        "tipo_conta": true,
+        "beneficiario": true,
+        "data_emissao": true,
+        "data_pagamento": true,
+        "pix_copia_cola": true,
+        "data_vencimento": true,
+        "linha_digitavel": true,
+        "cliente_cpf_cnpj": true,
+        "notificacao_lida": true,
+        "lembrete_notificacao": true,
+        "comprovante_autenticacao": true
+      },
+      "filters": {
+        "link": "$and",
+        "conditions": []
+      }
+    }
+  },
+  "b2b93483-7a4c-42d7-83c8-b144778bd3d4": {
+    "id": "b2b93483-7a4c-42d7-83c8-b144778bd3d4",
+    "tableId": "3096b72d-1083-4068-a2fe-b695e66c3020",
+    "parameters": [],
+    "security": {
+      "accessRule": "authenticated"
+    },
+    "config": {
+      "sort": [
+        {
+          "field": [
+            "posicao"
+          ],
+          "direction": "ASC"
+        },
+        {
+          "field": [
+            "created_at"
+          ],
+          "direction": "DESC"
+        }
+      ],
+      "count": "exact",
+      "limit": 500,
+      "columns": {
+        "id": true,
+        "origem": true,
+        "status": true,
+        "titulo": true,
+        "posicao": true,
+        "descricao": true,
+        "created_at": true,
+        "created_by": true,
+        "empresa_id": true,
+        "prioridade": true,
+        "updated_at": true,
+        "responsavel": true,
+        "data_vencimento": true
+      }
+    }
+  },
+  "8ff06b04-c456-41e2-adc0-6d43e844f3a0": {
+    "id": "8ff06b04-c456-41e2-adc0-6d43e844f3a0",
+    "tableId": "3a77c823-de5c-41f9-ac12-affd965e7650",
+    "parameters": [],
+    "security": {
+      "accessRule": "authenticated"
+    },
+    "config": {
+      "sort": [
+        {
+          "field": [
+            "data_vencimento"
+          ],
+          "direction": "ASC"
+        }
+      ],
+      "count": "exact",
+      "limit": 100,
+      "columns": "*"
+    }
+  },
+  "e553f7db-91b3-400c-a510-87a9d3e6564f": {
+    "id": "e553f7db-91b3-400c-a510-87a9d3e6564f",
+    "tableId": "5bfd6ea3-1a9d-4800-8160-abcbb5a7881e",
+    "parameters": [
+      {
+        "name": "search",
+        "type": "text",
+        "value": "",
+        "description": "Termo opcional para filtrar produtos por nome, código de barras, categoria ou fornecedor."
+      }
+    ],
+    "security": {
+      "accessRule": "authenticated"
+    },
+    "config": {
+      "sort": [
+        {
+          "field": [
+            "nome"
+          ],
+          "direction": "ASC"
+        }
+      ],
+      "count": "exact",
+      "limit": 200,
+      "columns": "*",
+      "filters": {
+        "link": "$or",
+        "conditions": [
+          {
+            "field": [
+              "nome"
+            ],
+            "value": {
+              "code": "context.parameters['search']",
+              "__wwtype": "f"
+            },
+            "operator": "$iLike:contains",
+            "isEmptyIgnored": true
+          },
+          {
+            "field": [
+              "codigo_barras"
+            ],
+            "value": {
+              "code": "context.parameters['search']",
+              "__wwtype": "f"
+            },
+            "operator": "$iLike:contains",
+            "isEmptyIgnored": true
+          },
+          {
+            "field": [
+              "categoria"
+            ],
+            "value": {
+              "code": "context.parameters['search']",
+              "__wwtype": "f"
+            },
+            "operator": "$iLike:contains",
+            "isEmptyIgnored": true
+          },
+          {
+            "field": [
+              "fornecedor"
+            ],
+            "value": {
+              "code": "context.parameters['search']",
+              "__wwtype": "f"
+            },
+            "operator": "$iLike:contains",
+            "isEmptyIgnored": true
+          }
+        ]
+      }
+    }
+  },
+  "55089634-2a2c-462b-bdce-8d4df6801489": {
+    "id": "55089634-2a2c-462b-bdce-8d4df6801489",
+    "tableId": "c9a43571-479f-4717-97be-33fcdd336960",
+    "parameters": [],
+    "security": {
+      "accessRule": "authenticated"
+    },
+    "config": {
+      "sort": [
+        {
+          "field": [
+            "created_at"
+          ],
+          "direction": "DESC"
+        }
+      ],
+      "count": "exact",
+      "columns": {
+        "id": true,
+        "source": true,
+        "status": true,
+        "byte_size": true,
+        "mime_type": true,
+        "created_at": true,
+        "storage_path": true,
+        "source_filename": true
+      },
+      "filters": {
+        "link": "$and",
+        "conditions": [
+          {
+            "field": [
+              "source"
+            ],
+            "value": "email_inbound",
+            "operator": "$eq"
+          }
+        ]
+      }
+    }
+  },
+  "e348954a-84b0-4582-baf7-41651d852cf0": {
+    "id": "e348954a-84b0-4582-baf7-41651d852cf0",
+    "tableId": "66e8241e-632d-43c9-8ba1-8359f0ff8a89",
+    "parameters": [],
+    "security": {
+      "accessRule": "authenticated"
+    },
+    "config": {
+      "sort": [
+        {
+          "field": [
+            "created_at"
+          ],
+          "direction": "DESC"
+        }
+      ],
+      "count": "exact",
+      "columns": {
+        "id": true,
+        "amount": true,
+        "currency": true,
+        "due_date": true,
+        "warnings": true,
+        "item_type": true,
+        "confidence": true,
+        "created_at": true,
+        "description": true,
+        "document_id": true,
+        "review_status": true,
+        "document_number": true,
+        "beneficiary_name": true
+      },
+      "filters": {
+        "link": "$and",
+        "conditions": [
+          {
+            "field": [
+              "review_status"
+            ],
+            "value": "needs_review",
+            "operator": "$eq"
+          }
+        ]
+      }
+    }
+  },
+  "82ad8029-6ea8-4e4c-bcb3-8c766acdea38": {
+    "id": "82ad8029-6ea8-4e4c-bcb3-8c766acdea38",
+    "tableId": "512311c4-9cdb-461d-84b1-5e8e4c06c703",
+    "parameters": [],
+    "security": {
+      "accessRule": "authenticated"
+    },
+    "config": {
+      "sort": [
+        {
+          "field": [
+            "data_vencimento"
+          ],
+          "direction": "ASC"
+        }
+      ],
+      "count": "exact",
+      "limit": 100,
+      "columns": {
+        "id": true,
+        "status": true,
+        "criado_em": true,
+        "atualizado_em": true,
+        "codigo_barras": true,
+        "transaction_id": true,
+        "valor_centavos": true,
+        "data_vencimento": true,
+        "linha_digitavel": true,
+        "beneficiario_nome": true,
+        "dda_assinatura_id": true,
+        "documento_pagador": true,
+        "situacao_pagamento": true,
+        "beneficiario_documento": true
+      }
+    }
+  }
+}
