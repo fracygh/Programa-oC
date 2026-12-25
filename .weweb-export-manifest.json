@@ -1,7 +1,7 @@
 {
   "version": 1,
   "managedFiles": {
-    ".env": "f5171fbd1bdbbbec179753e4f4e9c64221925010",
+    ".env": "017b071f40aa592dd2250d28f10e98b78097b3f4",
     ".gitignore": "c7d3aaf8742836354e8732489a6d226bc6ed8e33",
     ".node-version": "a45fd52cc5891570d6299fab38643103c3955474",
     ".prettierrc": "3a76462e2b22537674a76c0b545226a53a3dcd20",
@@ -50,11 +50,11 @@
     "src/data/integrationTables.json": "b897b421558317dc9227a604746e24bc5351857c",
     "src/data/jobs.json": "609b92955921f70cf5d8b3e0bb33d5543d807758",
     "src/data/mcp.json": "9e26dfeeb6e641a33dae4961196235bdb965b21b",
-    "src/data/pages.json": "073511f95f1000bc2e97356b846fc586e9b97eba",
+    "src/data/pages.json": "3e3ef3d95456791590aee96c6be6d2734262dae5",
     "src/data/secureEnvironmentNames.json": "9a32e7dfcef0a7323af140c065ce8c33b66ec542",
     "src/data/tableFormulaColumns.json": "9e26dfeeb6e641a33dae4961196235bdb965b21b",
-    "src/data/tableViews.json": "a36ca5f5d448fec686d29117ab678afa67d13309",
-    "src/data/workflows.json": "dda53ab93ad12ce477cbb99c9a16cff28fb189c3",
+    "src/data/tableViews.json": "fd67d0f8bc4f8b998a175a3362c8e783c79d8f44",
+    "src/data/workflows.json": "1de4a62762689eacc6cd468ae4e5f57ba7ae509b",
     "src/index_lambda.ts": "3be58b12ca8360230113c8f793359bf6734f1c31",
     "src/index_server.ts": "dfa6c1735b52e5e7ceee56af432d3a9a1443619a",
     "src/integrations/README.md": "c95df2517e8afda30c2fe6253ffcd8cd49b5b063",

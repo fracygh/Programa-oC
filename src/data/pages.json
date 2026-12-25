@@ -55,80 +55,10 @@
       "default": "assinatura-essencial"
     }
   },
-  "f7dabff6-22bf-4207-a6fd-f7936f731a89": {
-    "id": "f7dabff6-22bf-4207-a6fd-f7936f731a89",
-    "paths": {
-      "pt": "simulador",
-      "default": "simulador"
-    }
-  },
-  "58200323-ec43-4bbf-905b-9f4bb98f5768": {
-    "id": "58200323-ec43-4bbf-905b-9f4bb98f5768",
-    "paths": {
-      "pt": "admin-master",
-      "default": "admin-master"
-    }
-  },
-  "4104a4d5-a275-4959-aaf3-c982bd02dfdf": {
-    "id": "4104a4d5-a275-4959-aaf3-c982bd02dfdf",
-    "paths": {
-      "pt": "kanban-board-page",
-      "default": "kanban-board-page"
-    }
-  },
-  "3da11a91-5e59-4aee-8e08-f728c3e1f028": {
-    "id": "3da11a91-5e59-4aee-8e08-f728c3e1f028",
-    "paths": {
-      "pt": "recuperar-senha",
-      "default": "recuperar-senha"
-    }
-  },
-  "3774f4af-3861-40e4-b83e-7a521ee5603c": {
-    "id": "3774f4af-3861-40e4-b83e-7a521ee5603c",
-    "paths": {
-      "pt": "inventario-ti/nova-manutencao",
-      "default": "inventario-ti/nova-manutencao"
-    }
-  },
-  "eafff71f-bae1-48bf-91c5-0f2ab286966c": {
-    "id": "eafff71f-bae1-48bf-91c5-0f2ab286966c",
-    "paths": {
-      "pt": "create-user-page",
-      "default": "create-user-page"
-    }
-  },
-  "554584c2-96b5-402f-b6d9-45e3e3a8840f": {
-    "id": "554584c2-96b5-402f-b6d9-45e3e3a8840f",
-    "paths": {
-      "pt": "profile-page",
-      "default": "profile-page"
-    }
-  },
-  "b35027d3-ecb4-458e-93c2-15abc8c43f1f": {
-    "id": "b35027d3-ecb4-458e-93c2-15abc8c43f1f",
-    "paths": {
-      "pt": "order-success-page",
-      "default": "order-success-page"
-    }
-  },
-  "958bdc10-5766-4973-96e9-6e468a1ae430": {
-    "id": "958bdc10-5766-4973-96e9-6e468a1ae430",
-    "paths": {
-      "pt": "home",
-      "default": "home"
-    }
-  },
   "08bd37d3-198f-438d-9494-f8dd15cf846d": {
     "id": "08bd37d3-198f-438d-9494-f8dd15cf846d",
     "paths": {
       "default": "marca/empresa/{{empresa_id|}}"
-    }
-  },
-  "6509e9d4-876f-4966-b77c-bf741ffba1f4": {
-    "id": "6509e9d4-876f-4966-b77c-bf741ffba1f4",
-    "paths": {
-      "pt": "planos",
-      "default": "planos"
     }
   },
   "46e3ca84-cccd-4951-abba-b50549fc5cfd": {
@@ -136,13 +66,6 @@
     "paths": {
       "pt": "financeiro/conectar-malvo-teste",
       "default": "financeiro/conectar-malvo-teste"
-    }
-  },
-  "91245e45-ccdb-4084-a593-27d36bbde1b2": {
-    "id": "91245e45-ccdb-4084-a593-27d36bbde1b2",
-    "paths": {
-      "pt": "clientes",
-      "default": "clientes"
     }
   },
   "8405d622-2c30-496b-b9c4-9a9f20207b29": {
@@ -172,25 +95,11 @@
       "default": "marca"
     }
   },
-  "a5f4cd91-8107-44b7-b93b-ce3b0b086290": {
-    "id": "a5f4cd91-8107-44b7-b93b-ce3b0b086290",
-    "paths": {
-      "pt": "notificacoes",
-      "default": "notificacoes"
-    }
-  },
   "02a001c7-4412-44fc-814d-5c8d812efda3": {
     "id": "02a001c7-4412-44fc-814d-5c8d812efda3",
     "paths": {
       "pt": "email",
       "default": "email"
-    }
-  },
-  "3aad679f-67ad-45a3-9566-4594cd12c148": {
-    "id": "3aad679f-67ad-45a3-9566-4594cd12c148",
-    "paths": {
-      "pt": "financeiro",
-      "default": "financeiro"
     }
   },
   "31cccca6-ba31-4c8e-adce-f65124d2a14f": {
@@ -200,17 +109,129 @@
       "default": "assinatura-tudo-ilimitado"
     }
   },
-  "a6e03c56-87d9-4b5e-ba8d-20c22f66c5a2": {
-    "id": "a6e03c56-87d9-4b5e-ba8d-20c22f66c5a2",
+  "9b7731c7-5809-4c4c-b6b3-a7c98c70322c": {
+    "id": "9b7731c7-5809-4c4c-b6b3-a7c98c70322c",
     "paths": {
-      "pt": "financeiro/efi",
-      "default": "financeiro/efi"
+      "pt": "chatbot",
+      "default": "chatbot"
+    }
+  },
+  "554584c2-96b5-402f-b6d9-45e3e3a8840f": {
+    "id": "554584c2-96b5-402f-b6d9-45e3e3a8840f",
+    "paths": {
+      "pt": "profile-page",
+      "default": "profile-page"
     }
   },
   "7c4c32bf-46d0-4150-ae0d-be033ffdb0dc": {
     "id": "7c4c32bf-46d0-4150-ae0d-be033ffdb0dc",
     "paths": {
       "default": "rh"
+    }
+  },
+  "3aad679f-67ad-45a3-9566-4594cd12c148": {
+    "id": "3aad679f-67ad-45a3-9566-4594cd12c148",
+    "paths": {
+      "pt": "financeiro",
+      "default": "financeiro"
+    }
+  },
+  "3774f4af-3861-40e4-b83e-7a521ee5603c": {
+    "id": "3774f4af-3861-40e4-b83e-7a521ee5603c",
+    "paths": {
+      "pt": "inventario-ti/nova-manutencao",
+      "default": "inventario-ti/nova-manutencao"
+    }
+  },
+  "a5f4cd91-8107-44b7-b93b-ce3b0b086290": {
+    "id": "a5f4cd91-8107-44b7-b93b-ce3b0b086290",
+    "paths": {
+      "pt": "notificacoes",
+      "default": "notificacoes"
+    }
+  },
+  "07710efd-82ec-4097-b3ac-8f3e9781c353": {
+    "id": "07710efd-82ec-4097-b3ac-8f3e9781c353",
+    "paths": {
+      "pt": "financeiro/conectar-efi",
+      "default": "financeiro/conectar-efi"
+    }
+  },
+  "3da11a91-5e59-4aee-8e08-f728c3e1f028": {
+    "id": "3da11a91-5e59-4aee-8e08-f728c3e1f028",
+    "paths": {
+      "pt": "recuperar-senha",
+      "default": "recuperar-senha"
+    }
+  },
+  "6509e9d4-876f-4966-b77c-bf741ffba1f4": {
+    "id": "6509e9d4-876f-4966-b77c-bf741ffba1f4",
+    "paths": {
+      "pt": "planos",
+      "default": "planos"
+    }
+  },
+  "bfcedb08-aa63-4cf2-88c6-d83e68c7c8a2": {
+    "id": "bfcedb08-aa63-4cf2-88c6-d83e68c7c8a2",
+    "paths": {
+      "pt": "termos",
+      "default": "termos"
+    }
+  },
+  "f7dabff6-22bf-4207-a6fd-f7936f731a89": {
+    "id": "f7dabff6-22bf-4207-a6fd-f7936f731a89",
+    "paths": {
+      "pt": "simulador",
+      "default": "simulador"
+    }
+  },
+  "58200323-ec43-4bbf-905b-9f4bb98f5768": {
+    "id": "58200323-ec43-4bbf-905b-9f4bb98f5768",
+    "paths": {
+      "pt": "admin-master",
+      "default": "admin-master"
+    }
+  },
+  "4104a4d5-a275-4959-aaf3-c982bd02dfdf": {
+    "id": "4104a4d5-a275-4959-aaf3-c982bd02dfdf",
+    "paths": {
+      "pt": "kanban-board-page",
+      "default": "kanban-board-page"
+    }
+  },
+  "f74a6061-657f-4667-a41c-9ff0beec1c6e": {
+    "id": "f74a6061-657f-4667-a41c-9ff0beec1c6e",
+    "paths": {
+      "pt": "termos-e-condicoes",
+      "default": "termos-e-condicoes"
+    }
+  },
+  "eafff71f-bae1-48bf-91c5-0f2ab286966c": {
+    "id": "eafff71f-bae1-48bf-91c5-0f2ab286966c",
+    "paths": {
+      "pt": "create-user-page",
+      "default": "create-user-page"
+    }
+  },
+  "b35027d3-ecb4-458e-93c2-15abc8c43f1f": {
+    "id": "b35027d3-ecb4-458e-93c2-15abc8c43f1f",
+    "paths": {
+      "pt": "order-success-page",
+      "default": "order-success-page"
+    }
+  },
+  "958bdc10-5766-4973-96e9-6e468a1ae430": {
+    "id": "958bdc10-5766-4973-96e9-6e468a1ae430",
+    "paths": {
+      "pt": "home",
+      "default": "home"
+    }
+  },
+  "91245e45-ccdb-4084-a593-27d36bbde1b2": {
+    "id": "91245e45-ccdb-4084-a593-27d36bbde1b2",
+    "paths": {
+      "pt": "clientes",
+      "default": "clientes"
     }
   },
   "262a2289-8024-4abf-b0cb-1af61bb804f5": {
@@ -220,11 +241,11 @@
       "default": "login"
     }
   },
-  "a432efe7-aa29-411e-95f8-eec72ce239d8": {
-    "id": "a432efe7-aa29-411e-95f8-eec72ce239d8",
+  "a6e03c56-87d9-4b5e-ba8d-20c22f66c5a2": {
+    "id": "a6e03c56-87d9-4b5e-ba8d-20c22f66c5a2",
     "paths": {
-      "pt": "pessoal",
-      "default": "pessoal"
+      "pt": "financeiro/efi",
+      "default": "financeiro/efi"
     }
   },
   "cf030d00-38b9-4454-ac8a-3ee8b91402fc": {
@@ -235,25 +256,18 @@
     },
     "isHomePage": true
   },
+  "a432efe7-aa29-411e-95f8-eec72ce239d8": {
+    "id": "a432efe7-aa29-411e-95f8-eec72ce239d8",
+    "paths": {
+      "pt": "pessoal",
+      "default": "pessoal"
+    }
+  },
   "1b4a4fb9-6078-43b5-93ff-f90f1992b5a7": {
     "id": "1b4a4fb9-6078-43b5-93ff-f90f1992b5a7",
     "paths": {
       "pt": "estoque/novo-produto",
       "default": "estoque/novo-produto"
-    }
-  },
-  "07710efd-82ec-4097-b3ac-8f3e9781c353": {
-    "id": "07710efd-82ec-4097-b3ac-8f3e9781c353",
-    "paths": {
-      "pt": "financeiro/conectar-efi",
-      "default": "financeiro/conectar-efi"
-    }
-  },
-  "bfcedb08-aa63-4cf2-88c6-d83e68c7c8a2": {
-    "id": "bfcedb08-aa63-4cf2-88c6-d83e68c7c8a2",
-    "paths": {
-      "pt": "termos",
-      "default": "termos"
     }
   },
   "8b6b578a-7a93-421c-b8cb-24620d5132d7": {
@@ -357,13 +371,6 @@
       "default": "inventario-ti"
     }
   },
-  "f74a6061-657f-4667-a41c-9ff0beec1c6e": {
-    "id": "f74a6061-657f-4667-a41c-9ff0beec1c6e",
-    "paths": {
-      "pt": "termos-e-condicoes",
-      "default": "termos-e-condicoes"
-    }
-  },
   "24510898-4f07-4e2f-8547-ae87af3abc35": {
     "id": "24510898-4f07-4e2f-8547-ae87af3abc35",
     "paths": {
@@ -403,13 +410,6 @@
     "paths": {
       "pt": "inventario-ti/novo-emprestimo",
       "default": "inventario-ti/novo-emprestimo"
-    }
-  },
-  "9b7731c7-5809-4c4c-b6b3-a7c98c70322c": {
-    "id": "9b7731c7-5809-4c4c-b6b3-a7c98c70322c",
-    "paths": {
-      "pt": "chatbot",
-      "default": "chatbot"
     }
   },
   "bcbb24bd-2be3-4411-8ad4-b81efd7e36bb": {
